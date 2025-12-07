@@ -1,5 +1,19 @@
-# Agent Battle Simulator - Dependencies
-# Keine externen Dependencies erforderlich!
-# Das Spiel nutzt nur Python Standard Library
+# Agent Battle Simulator - Consolidated Dependencies
+
+# Core Features (v1.0 - v5.0)
+
+# v2.0 - PyGame Edition
+pygame>=2.5.0
+
+# v3.0 - WOW Features
+openai>=1.0.0  # AI-Generated Actions & Therapy (GPT-4)
+fpdf2>=2.7.0   # PDF-Export for Agent Therapy
+
+# v4.0 - Cline Edition
+click>=8.1.0   # CLI Framework
+fastapi>=0.104.0        # Web API framework for Dashboard
+uvicorn[standard]>=0.24.0  # ASGI server for Dashboard
+websockets>=12.0        # WebSocket support for Dashboard
+schedule>=1.2.0         # Job scheduling for Autonomous Battle League
 
 # Python Version: 3.8+
